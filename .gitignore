@@ -1,0 +1,73 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+*.pyo
+*.pyd
+*.pkl
+*.db
+*.sqlite3
+
+# Jupyter Notebooks
+.ipynb_checkpoints/
+*.nbconvert.ipynb
+
+# VS Code
+.vscode/
+
+# Environments
+.env
+.venv/
+venv/
+ENV/
+
+# Data files
+*.csv
+*.tsv
+*.xls
+*.xlsx
+*.h5
+*.hdf5
+*.parquet
+*.feather
+*.jsonl
+*.log
+*.tmp
+*.bak
+
+# Model files
+*.pt
+*.pth
+*.ckpt
+*.h5
+*.pb
+*.tflite
+*.onnx
+*.joblib
+*.pkl
+*.safetensors
+
+# Checkpoints
+checkpoint-*/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Ignore output and results
+output_*.csv
+results_*.csv
+*.out
+*.err
+
+# Ignore training results
+training_results/
+
+# Ignore exp and test files
+exp.json
+test.txt
